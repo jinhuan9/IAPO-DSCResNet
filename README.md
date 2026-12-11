@@ -16,6 +16,5 @@ The datasets used in this study are available from the following original source
 
 - **Southeast University (SEU) bearing fault subset of the gearbox dataset:** https://github.com/cathysiyu/Mechanical-datasets
 
-- **Case Western Reserve University (CWRU) bearing dataset:** https://engineering.case.edu/bearingdatacenter/download-data-file
 
-The SEU and CWRU datasets are publicly available.
+The SEU datasets are publicly available.
